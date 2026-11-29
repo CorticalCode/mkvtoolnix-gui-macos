@@ -1143,10 +1143,10 @@ _dmg_volume="/Volumes/MKVToolNix-${MTX_VER}-${DMG_REVISION}-${MACHINE_ARCH}"
 echo "To install and test:"
 if [[ -e "${_dmg_volume}" ]]; then
   echo "    ${_dmg_volume} is already mounted; detach it first, or this DMG mounts under another name:"
-  echo "    hdiutil detach \"${_dmg_volume}\""
+  echo "    diskutil eject \"${_dmg_volume}\""
 fi
 echo "    open \"${BUILD_DIR}/${DMG_FINAL_NAME}\""
 echo "    cp -R \"${_dmg_volume}/${APP_BUNDLE_NAME}\" /Applications/"
-echo "    hdiutil detach \"${_dmg_volume}\""
+echo "    diskutil eject \"${_dmg_volume}\""
 echo ""
 echo "NOTE: This DMG is an experimental build — NOT a release. release/ was not touched."
